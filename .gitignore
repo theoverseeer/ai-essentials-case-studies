@@ -1,0 +1,11 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# generated or local-only files
+eval_results.json
+old/
+*.zip

@@ -1,0 +1,51 @@
+sku,product_name,category,unit_price_php,warranty_months,active,total_stock
+SKU-0001,Astra Wireless Mouse,Electronics,699,6,Yes,99
+SKU-0002,Vertex Mechanical Keyboard,Electronics,1199,0,Yes,22
+SKU-0003,Nova USB-C Hub,Electronics,5999,12,Yes,80
+SKU-0004,Astra Bluetooth Speaker,Electronics,499,3,Yes,16
+SKU-0005,Kinetic Webcam,Electronics,1199,0,Yes,82
+SKU-0006,Vertex Power Bank,Electronics,5999,24,Yes,96
+SKU-0007,Vertex Wireless Earbuds,Electronics,2999,24,Yes,62
+SKU-0008,Astra Portable SSD,Electronics,1299,3,Yes,102
+SKU-0009,Nexa Laptop Stand,Electronics,2999,3,Yes,40
+SKU-0010,Nexa Smart Plug,Electronics,999,0,Yes,18
+SKU-0011,Nova Air Fryer,Home,2499,6,Yes,50
+SKU-0012,Pulse Electric Kettle,Home,7999,0,Yes,108
+SKU-0013,Kinetic Desk Lamp,Home,3499,12,Yes,20
+SKU-0014,Kinetic Storage Box,Home,599,24,Yes,42
+SKU-0015,Solace Bedsheet Set,Home,1999,0,Yes,29
+SKU-0016,Vertex Rice Cooker,Home,499,6,Yes,103
+SKU-0017,Vertex Vacuum Cleaner,Home,599,0,Yes,115
+SKU-0018,Pulse Water Bottle,Home,2499,6,Yes,63
+SKU-0019,Nexa Food Container Set,Home,899,3,Yes,50
+SKU-0020,Nova Extension Cord,Home,1299,3,Yes,82
+SKU-0021,Vertex Notebook Set,Office,5999,12,Yes,25
+SKU-0022,Pulse Ballpen Pack,Office,2499,24,Yes,86
+SKU-0023,Nexa Desk Organizer,Office,1199,0,Yes,112
+SKU-0024,Astra Ergonomic Chair,Office,1199,6,Yes,108
+SKU-0025,Pulse Whiteboard,Office,2499,3,Yes,13
+SKU-0026,Nexa Printer Paper,Office,6999,12,Yes,32
+SKU-0027,Mira Document Tray,Office,2499,6,Yes,23
+SKU-0028,Vertex Laptop Sleeve,Office,799,24,Yes,100
+SKU-0029,Pulse Backpack,Office,5999,24,Yes,100
+SKU-0030,Solace Calculator,Office,2999,6,Yes,56
+SKU-0031,Lumen Yoga Mat,Fitness,1199,12,Yes,70
+SKU-0032,Astra Resistance Bands,Fitness,599,0,Yes,115
+SKU-0033,Lumen Dumbbell Pair,Fitness,799,12,Yes,106
+SKU-0034,Nova Jump Rope,Fitness,7999,12,Yes,54
+SKU-0035,Mira Fitness Bottle,Fitness,7999,6,Yes,72
+SKU-0036,Astra Foam Roller,Fitness,5999,0,Yes,92
+SKU-0037,Pulse Gym Towel,Fitness,5999,6,Yes,103
+SKU-0038,Pulse Exercise Ball,Fitness,699,3,Yes,60
+SKU-0039,Astra Running Belt,Fitness,3499,6,Yes,97
+SKU-0040,Lumen Digital Scale,Fitness,4999,0,Yes,69
+SKU-0041,Kinetic Hair Dryer,Personal Care,1499,3,Yes,82
+SKU-0042,Nexa Electric Toothbrush,Personal Care,799,3,Yes,102
+SKU-0043,Kinetic Face Towel Set,Personal Care,5999,24,Yes,5
+SKU-0044,Mira Shaver,Personal Care,1799,0,Yes,7
+SKU-0045,Pulse Makeup Mirror,Personal Care,1999,0,Yes,35
+SKU-0046,Solace Travel Kit,Personal Care,1199,0,Yes,15
+SKU-0047,Nova Handheld Fan,Personal Care,3999,24,Yes,102
+SKU-0048,Lumen Massage Gun,Personal Care,799,12,Yes,89
+SKU-0049,Lumen Body Scale,Personal Care,5999,24,Yes,38
+SKU-0050,Orion Facial Steamer,Personal Care,7999,24,Yes,32

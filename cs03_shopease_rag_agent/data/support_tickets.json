@@ -1,0 +1,1004 @@
+{
+  "support_tickets": [
+    {
+      "ticket_id": "TKT-5001",
+      "created_date": "2026-09-02",
+      "customer_id": "CUST-001",
+      "order_id": "ORD-1025",
+      "issue_type": "Damaged item",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer reports that the item from ORD-1025 arrived damaged and asks whether it can be returned for a refund."
+    },
+    {
+      "ticket_id": "TKT-5002",
+      "created_date": "2026-09-05",
+      "customer_id": "CUST-029",
+      "order_id": "ORD-1080",
+      "issue_type": "Missing accessory",
+      "priority": "High",
+      "status": "Closed",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5003",
+      "created_date": "2026-07-27",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1197",
+      "issue_type": "Missing accessory",
+      "priority": "Low",
+      "status": "Pending Customer",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5004",
+      "created_date": "2026-07-11",
+      "customer_id": "CUST-048",
+      "order_id": "ORD-1082",
+      "issue_type": "Late delivery",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5005",
+      "created_date": "2026-07-19",
+      "customer_id": "CUST-025",
+      "order_id": "ORD-1033",
+      "issue_type": "Wrong item",
+      "priority": "Medium",
+      "status": "Open",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5006",
+      "created_date": "2026-07-29",
+      "customer_id": "CUST-004",
+      "order_id": "ORD-1032",
+      "issue_type": "Wrong item",
+      "priority": "Low",
+      "status": "Pending Customer",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5007",
+      "created_date": "2026-09-01",
+      "customer_id": "CUST-038",
+      "order_id": "ORD-1083",
+      "issue_type": "Refund request",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5008",
+      "created_date": "2026-06-10",
+      "customer_id": "CUST-013",
+      "order_id": "ORD-1021",
+      "issue_type": "Product question",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5009",
+      "created_date": "2026-07-26",
+      "customer_id": "CUST-025",
+      "order_id": "ORD-1033",
+      "issue_type": "Product question",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5010",
+      "created_date": "2026-06-19",
+      "customer_id": "CUST-040",
+      "order_id": "ORD-1129",
+      "issue_type": "Wrong item",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5011",
+      "created_date": "2026-09-10",
+      "customer_id": "CUST-039",
+      "order_id": "ORD-1044",
+      "issue_type": "Warranty concern",
+      "priority": "Low",
+      "status": "Open",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5012",
+      "created_date": "2026-06-16",
+      "customer_id": "CUST-013",
+      "order_id": "ORD-1021",
+      "issue_type": "Damaged item",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5013",
+      "created_date": "2026-07-27",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1197",
+      "issue_type": "Missing accessory",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5014",
+      "created_date": "2026-08-05",
+      "customer_id": "CUST-007",
+      "order_id": "ORD-1128",
+      "issue_type": "Product question",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5015",
+      "created_date": "2026-06-19",
+      "customer_id": "CUST-006",
+      "order_id": "ORD-1176",
+      "issue_type": "Missing accessory",
+      "priority": "Medium",
+      "status": "Open",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5016",
+      "created_date": "2026-07-13",
+      "customer_id": "CUST-034",
+      "order_id": "ORD-1177",
+      "issue_type": "Damaged item",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5017",
+      "created_date": "2026-08-05",
+      "customer_id": "CUST-011",
+      "order_id": "ORD-1124",
+      "issue_type": "Payment issue",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5018",
+      "created_date": "2026-08-02",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1081",
+      "issue_type": "Warranty concern",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5019",
+      "created_date": "2026-07-19",
+      "customer_id": "CUST-039",
+      "order_id": "ORD-1195",
+      "issue_type": "Warranty concern",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5020",
+      "created_date": "2026-07-11",
+      "customer_id": "CUST-048",
+      "order_id": "ORD-1082",
+      "issue_type": "Refund request",
+      "priority": "Low",
+      "status": "Resolved",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5021",
+      "created_date": "2026-07-22",
+      "customer_id": "CUST-031",
+      "order_id": "ORD-1116",
+      "issue_type": "Refund request",
+      "priority": "Low",
+      "status": "Open",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5022",
+      "created_date": "2026-09-07",
+      "customer_id": "CUST-001",
+      "order_id": "ORD-1075",
+      "issue_type": "Missing accessory",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5023",
+      "created_date": "2026-07-06",
+      "customer_id": "CUST-049",
+      "order_id": "ORD-1041",
+      "issue_type": "Warranty concern",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5024",
+      "created_date": "2026-06-10",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1049",
+      "issue_type": "Wrong item",
+      "priority": "High",
+      "status": "Closed",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5025",
+      "created_date": "2026-08-08",
+      "customer_id": "CUST-007",
+      "order_id": "ORD-1128",
+      "issue_type": "Product question",
+      "priority": "Low",
+      "status": "Open",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5026",
+      "created_date": "2026-07-27",
+      "customer_id": "CUST-025",
+      "order_id": "ORD-1101",
+      "issue_type": "Payment issue",
+      "priority": "Low",
+      "status": "Resolved",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5027",
+      "created_date": "2026-08-30",
+      "customer_id": "CUST-024",
+      "order_id": "ORD-1013",
+      "issue_type": "Damaged item",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5028",
+      "created_date": "2026-07-03",
+      "customer_id": "CUST-043",
+      "order_id": "ORD-1074",
+      "issue_type": "Damaged item",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5029",
+      "created_date": "2026-08-08",
+      "customer_id": "CUST-004",
+      "order_id": "ORD-1068",
+      "issue_type": "Warranty concern",
+      "priority": "Medium",
+      "status": "Open",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5030",
+      "created_date": "2026-06-23",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1103",
+      "issue_type": "Damaged item",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5031",
+      "created_date": "2026-07-25",
+      "customer_id": "CUST-036",
+      "order_id": "ORD-1093",
+      "issue_type": "Product question",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5032",
+      "created_date": "2026-09-06",
+      "customer_id": "CUST-009",
+      "order_id": "ORD-1196",
+      "issue_type": "Product question",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5033",
+      "created_date": "2026-07-23",
+      "customer_id": "CUST-025",
+      "order_id": "ORD-1033",
+      "issue_type": "Late delivery",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5034",
+      "created_date": "2026-08-03",
+      "customer_id": "CUST-008",
+      "order_id": "ORD-1143",
+      "issue_type": "Warranty concern",
+      "priority": "Low",
+      "status": "Closed",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5035",
+      "created_date": "2026-06-10",
+      "customer_id": "CUST-040",
+      "order_id": "ORD-1129",
+      "issue_type": "Damaged item",
+      "priority": "Low",
+      "status": "Pending Customer",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5036",
+      "created_date": "2026-08-08",
+      "customer_id": "CUST-010",
+      "order_id": "ORD-1183",
+      "issue_type": "Warranty concern",
+      "priority": "High",
+      "status": "Closed",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5037",
+      "created_date": "2026-07-30",
+      "customer_id": "CUST-049",
+      "order_id": "ORD-1039",
+      "issue_type": "Wrong item",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5038",
+      "created_date": "2026-08-10",
+      "customer_id": "CUST-010",
+      "order_id": "ORD-1042",
+      "issue_type": "Missing accessory",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5039",
+      "created_date": "2026-08-09",
+      "customer_id": "CUST-024",
+      "order_id": "ORD-1152",
+      "issue_type": "Warranty concern",
+      "priority": "High",
+      "status": "Closed",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5040",
+      "created_date": "2026-08-29",
+      "customer_id": "CUST-044",
+      "order_id": "ORD-1182",
+      "issue_type": "Product question",
+      "priority": "Low",
+      "status": "Resolved",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5041",
+      "created_date": "2026-08-28",
+      "customer_id": "CUST-012",
+      "order_id": "ORD-1085",
+      "issue_type": "Late delivery",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5042",
+      "created_date": "2026-08-09",
+      "customer_id": "CUST-039",
+      "order_id": "ORD-1186",
+      "issue_type": "Damaged item",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5043",
+      "created_date": "2026-08-27",
+      "customer_id": "CUST-028",
+      "order_id": "ORD-1168",
+      "issue_type": "Refund request",
+      "priority": "High",
+      "status": "Closed",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5044",
+      "created_date": "2026-09-03",
+      "customer_id": "CUST-039",
+      "order_id": "ORD-1044",
+      "issue_type": "Missing accessory",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5045",
+      "created_date": "2026-06-27",
+      "customer_id": "CUST-002",
+      "order_id": "ORD-1009",
+      "issue_type": "Late delivery",
+      "priority": "Low",
+      "status": "Closed",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5046",
+      "created_date": "2026-07-30",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1081",
+      "issue_type": "Missing accessory",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5047",
+      "created_date": "2026-08-09",
+      "customer_id": "CUST-022",
+      "order_id": "ORD-1106",
+      "issue_type": "Payment issue",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5048",
+      "created_date": "2026-08-11",
+      "customer_id": "CUST-042",
+      "order_id": "ORD-1133",
+      "issue_type": "Refund request",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5049",
+      "created_date": "2026-08-15",
+      "customer_id": "CUST-007",
+      "order_id": "ORD-1135",
+      "issue_type": "Missing accessory",
+      "priority": "Low",
+      "status": "Closed",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5050",
+      "created_date": "2026-08-30",
+      "customer_id": "CUST-043",
+      "order_id": "ORD-1137",
+      "issue_type": "Warranty concern",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5051",
+      "created_date": "2026-07-03",
+      "customer_id": "CUST-010",
+      "order_id": "ORD-1157",
+      "issue_type": "Payment issue",
+      "priority": "Low",
+      "status": "Resolved",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5052",
+      "created_date": "2026-08-04",
+      "customer_id": "CUST-008",
+      "order_id": "ORD-1143",
+      "issue_type": "Product question",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5053",
+      "created_date": "2026-08-11",
+      "customer_id": "CUST-012",
+      "order_id": "ORD-1181",
+      "issue_type": "Refund request",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5054",
+      "created_date": "2026-08-08",
+      "customer_id": "CUST-034",
+      "order_id": "ORD-1090",
+      "issue_type": "Product question",
+      "priority": "Low",
+      "status": "Closed",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5055",
+      "created_date": "2026-08-26",
+      "customer_id": "CUST-025",
+      "order_id": "ORD-1102",
+      "issue_type": "Warranty concern",
+      "priority": "Medium",
+      "status": "Open",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5056",
+      "created_date": "2026-07-07",
+      "customer_id": "CUST-043",
+      "order_id": "ORD-1074",
+      "issue_type": "Late delivery",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5057",
+      "created_date": "2026-08-15",
+      "customer_id": "CUST-005",
+      "order_id": "ORD-1192",
+      "issue_type": "Payment issue",
+      "priority": "Low",
+      "status": "Resolved",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5058",
+      "created_date": "2026-07-02",
+      "customer_id": "CUST-007",
+      "order_id": "ORD-1144",
+      "issue_type": "Product question",
+      "priority": "Low",
+      "status": "Pending Customer",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5059",
+      "created_date": "2026-08-10",
+      "customer_id": "CUST-013",
+      "order_id": "ORD-1063",
+      "issue_type": "Damaged item",
+      "priority": "Low",
+      "status": "Pending Customer",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5060",
+      "created_date": "2026-07-17",
+      "customer_id": "CUST-047",
+      "order_id": "ORD-1014",
+      "issue_type": "Late delivery",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5061",
+      "created_date": "2026-07-28",
+      "customer_id": "CUST-036",
+      "order_id": "ORD-1026",
+      "issue_type": "Wrong item",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5062",
+      "created_date": "2026-08-27",
+      "customer_id": "CUST-031",
+      "order_id": "ORD-1105",
+      "issue_type": "Payment issue",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5063",
+      "created_date": "2026-06-25",
+      "customer_id": "CUST-006",
+      "order_id": "ORD-1194",
+      "issue_type": "Product question",
+      "priority": "Medium",
+      "status": "Open",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5064",
+      "created_date": "2026-07-27",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1197",
+      "issue_type": "Late delivery",
+      "priority": "Low",
+      "status": "Open",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5065",
+      "created_date": "2026-08-16",
+      "customer_id": "CUST-038",
+      "order_id": "ORD-1045",
+      "issue_type": "Missing accessory",
+      "priority": "Low",
+      "status": "Closed",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5066",
+      "created_date": "2026-08-31",
+      "customer_id": "CUST-030",
+      "order_id": "ORD-1127",
+      "issue_type": "Wrong item",
+      "priority": "Low",
+      "status": "Open",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5067",
+      "created_date": "2026-08-26",
+      "customer_id": "CUST-044",
+      "order_id": "ORD-1077",
+      "issue_type": "Late delivery",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5068",
+      "created_date": "2026-06-24",
+      "customer_id": "CUST-006",
+      "order_id": "ORD-1165",
+      "issue_type": "Payment issue",
+      "priority": "High",
+      "status": "Closed",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5069",
+      "created_date": "2026-06-18",
+      "customer_id": "CUST-020",
+      "order_id": "ORD-1070",
+      "issue_type": "Refund request",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5070",
+      "created_date": "2026-06-19",
+      "customer_id": "CUST-010",
+      "order_id": "ORD-1188",
+      "issue_type": "Payment issue",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5071",
+      "created_date": "2026-07-18",
+      "customer_id": "CUST-027",
+      "order_id": "ORD-1004",
+      "issue_type": "Warranty concern",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5072",
+      "created_date": "2026-08-20",
+      "customer_id": "CUST-038",
+      "order_id": "ORD-1045",
+      "issue_type": "Missing accessory",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5073",
+      "created_date": "2026-08-25",
+      "customer_id": "CUST-026",
+      "order_id": "ORD-1023",
+      "issue_type": "Missing accessory",
+      "priority": "Low",
+      "status": "Pending Customer",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5074",
+      "created_date": "2026-08-13",
+      "customer_id": "CUST-012",
+      "order_id": "ORD-1123",
+      "issue_type": "Warranty concern",
+      "priority": "Low",
+      "status": "Resolved",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5075",
+      "created_date": "2026-07-23",
+      "customer_id": "CUST-029",
+      "order_id": "ORD-1099",
+      "issue_type": "Refund request",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5076",
+      "created_date": "2026-08-27",
+      "customer_id": "CUST-008",
+      "order_id": "ORD-1078",
+      "issue_type": "Damaged item",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5077",
+      "created_date": "2026-06-11",
+      "customer_id": "CUST-022",
+      "order_id": "ORD-1178",
+      "issue_type": "Refund request",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5078",
+      "created_date": "2026-06-28",
+      "customer_id": "CUST-023",
+      "order_id": "ORD-1120",
+      "issue_type": "Product question",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5079",
+      "created_date": "2026-07-15",
+      "customer_id": "CUST-034",
+      "order_id": "ORD-1177",
+      "issue_type": "Late delivery",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5080",
+      "created_date": "2026-07-31",
+      "customer_id": "CUST-013",
+      "order_id": "ORD-1057",
+      "issue_type": "Wrong item",
+      "priority": "Low",
+      "status": "Closed",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5081",
+      "created_date": "2026-08-18",
+      "customer_id": "CUST-005",
+      "order_id": "ORD-1192",
+      "issue_type": "Warranty concern",
+      "priority": "High",
+      "status": "Closed",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5082",
+      "created_date": "2026-06-23",
+      "customer_id": "CUST-006",
+      "order_id": "ORD-1194",
+      "issue_type": "Refund request",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5083",
+      "created_date": "2026-08-18",
+      "customer_id": "CUST-007",
+      "order_id": "ORD-1135",
+      "issue_type": "Payment issue",
+      "priority": "High",
+      "status": "Resolved",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5084",
+      "created_date": "2026-07-02",
+      "customer_id": "CUST-022",
+      "order_id": "ORD-1020",
+      "issue_type": "Late delivery",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5085",
+      "created_date": "2026-06-20",
+      "customer_id": "CUST-039",
+      "order_id": "ORD-1147",
+      "issue_type": "Wrong item",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5086",
+      "created_date": "2026-06-30",
+      "customer_id": "CUST-035",
+      "order_id": "ORD-1030",
+      "issue_type": "Refund request",
+      "priority": "Medium",
+      "status": "Open",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5087",
+      "created_date": "2026-08-09",
+      "customer_id": "CUST-008",
+      "order_id": "ORD-1131",
+      "issue_type": "Payment issue",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5088",
+      "created_date": "2026-08-17",
+      "customer_id": "CUST-043",
+      "order_id": "ORD-1132",
+      "issue_type": "Missing accessory",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5089",
+      "created_date": "2026-07-04",
+      "customer_id": "CUST-007",
+      "order_id": "ORD-1144",
+      "issue_type": "Payment issue",
+      "priority": "High",
+      "status": "Open",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5090",
+      "created_date": "2026-08-24",
+      "customer_id": "CUST-025",
+      "order_id": "ORD-1102",
+      "issue_type": "Product question",
+      "priority": "High",
+      "status": "Pending Customer",
+      "summary": "Customer asks for additional information about the purchased product."
+    },
+    {
+      "ticket_id": "TKT-5091",
+      "created_date": "2026-06-14",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1149",
+      "issue_type": "Late delivery",
+      "priority": "Medium",
+      "status": "Resolved",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5092",
+      "created_date": "2026-07-05",
+      "customer_id": "CUST-007",
+      "order_id": "ORD-1180",
+      "issue_type": "Late delivery",
+      "priority": "Low",
+      "status": "Open",
+      "summary": "Customer says the order has not arrived within the expected delivery window."
+    },
+    {
+      "ticket_id": "TKT-5093",
+      "created_date": "2026-08-27",
+      "customer_id": "CUST-041",
+      "order_id": "ORD-1121",
+      "issue_type": "Damaged item",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer reports that the item arrived damaged and asks about replacement or refund options."
+    },
+    {
+      "ticket_id": "TKT-5094",
+      "created_date": "2026-07-24",
+      "customer_id": "CUST-033",
+      "order_id": "ORD-1197",
+      "issue_type": "Wrong item",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5095",
+      "created_date": "2026-07-10",
+      "customer_id": "CUST-041",
+      "order_id": "ORD-1115",
+      "issue_type": "Missing accessory",
+      "priority": "Low",
+      "status": "Pending Customer",
+      "summary": "Customer says an expected accessory was missing from the package."
+    },
+    {
+      "ticket_id": "TKT-5096",
+      "created_date": "2026-08-28",
+      "customer_id": "CUST-028",
+      "order_id": "ORD-1168",
+      "issue_type": "Warranty concern",
+      "priority": "Low",
+      "status": "Closed",
+      "summary": "Customer asks whether the product is still covered by warranty."
+    },
+    {
+      "ticket_id": "TKT-5097",
+      "created_date": "2026-06-20",
+      "customer_id": "CUST-026",
+      "order_id": "ORD-1136",
+      "issue_type": "Wrong item",
+      "priority": "Low",
+      "status": "Open",
+      "summary": "Customer received a different item from what was ordered."
+    },
+    {
+      "ticket_id": "TKT-5098",
+      "created_date": "2026-08-29",
+      "customer_id": "CUST-044",
+      "order_id": "ORD-1077",
+      "issue_type": "Payment issue",
+      "priority": "Medium",
+      "status": "Closed",
+      "summary": "Customer reports a payment discrepancy related to the order."
+    },
+    {
+      "ticket_id": "TKT-5099",
+      "created_date": "2026-09-05",
+      "customer_id": "CUST-019",
+      "order_id": "ORD-1059",
+      "issue_type": "Refund request",
+      "priority": "Medium",
+      "status": "Pending Customer",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    },
+    {
+      "ticket_id": "TKT-5100",
+      "created_date": "2026-08-08",
+      "customer_id": "CUST-039",
+      "order_id": "ORD-1071",
+      "issue_type": "Refund request",
+      "priority": "Low",
+      "status": "Closed",
+      "summary": "Customer requests a refund and wants to know the expected processing time."
+    }
+  ]
+}

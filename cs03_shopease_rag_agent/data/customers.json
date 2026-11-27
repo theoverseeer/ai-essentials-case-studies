@@ -1,0 +1,454 @@
+{
+  "customers": [
+    {
+      "customer_id": "CUST-001",
+      "name": "Ana Lim",
+      "email": "ana.001@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR005",
+      "city": "Cebu City",
+      "joined_date": "2025-11-18"
+    },
+    {
+      "customer_id": "CUST-002",
+      "name": "Carlo Castro",
+      "email": "carlo.002@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR008",
+      "city": "Iloilo City",
+      "joined_date": "2025-04-07"
+    },
+    {
+      "customer_id": "CUST-003",
+      "name": "Bea Garcia",
+      "email": "bea.003@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR004",
+      "city": "Muntinlupa City",
+      "joined_date": "2024-12-12"
+    },
+    {
+      "customer_id": "CUST-004",
+      "name": "Daniel Santos",
+      "email": "daniel.004@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR010",
+      "city": "Baguio City",
+      "joined_date": "2025-08-25"
+    },
+    {
+      "customer_id": "CUST-005",
+      "name": "Ella Tan",
+      "email": "ella.005@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR001",
+      "city": "Makati City",
+      "joined_date": "2025-10-08"
+    },
+    {
+      "customer_id": "CUST-006",
+      "name": "Francis Mendoza",
+      "email": "francis.006@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR004",
+      "city": "Muntinlupa City",
+      "joined_date": "2024-02-02"
+    },
+    {
+      "customer_id": "CUST-007",
+      "name": "Grace Aquino",
+      "email": "grace.007@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR002",
+      "city": "Taguig City",
+      "joined_date": "2024-10-12"
+    },
+    {
+      "customer_id": "CUST-008",
+      "name": "Henry Gonzales",
+      "email": "henry.008@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR004",
+      "city": "Muntinlupa City",
+      "joined_date": "2026-01-10"
+    },
+    {
+      "customer_id": "CUST-009",
+      "name": "Isabel Jacinto",
+      "email": "isabel.009@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR010",
+      "city": "Baguio City",
+      "joined_date": "2026-03-14"
+    },
+    {
+      "customer_id": "CUST-010",
+      "name": "Jose Gonzales",
+      "email": "jose.010@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR007",
+      "city": "Davao City",
+      "joined_date": "2024-04-09"
+    },
+    {
+      "customer_id": "CUST-011",
+      "name": "Katrina Evangelista",
+      "email": "katrina.011@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR006",
+      "city": "Cebu City",
+      "joined_date": "2025-04-23"
+    },
+    {
+      "customer_id": "CUST-012",
+      "name": "Luis Mendoza",
+      "email": "luis.012@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR002",
+      "city": "Taguig City",
+      "joined_date": "2026-01-15"
+    },
+    {
+      "customer_id": "CUST-013",
+      "name": "Mia Aquino",
+      "email": "mia.013@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR002",
+      "city": "Taguig City",
+      "joined_date": "2024-07-13"
+    },
+    {
+      "customer_id": "CUST-014",
+      "name": "Noel Ignacio",
+      "email": "noel.014@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR008",
+      "city": "Iloilo City",
+      "joined_date": "2024-07-06"
+    },
+    {
+      "customer_id": "CUST-015",
+      "name": "Olivia Flores",
+      "email": "olivia.015@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR008",
+      "city": "Iloilo City",
+      "joined_date": "2024-03-18"
+    },
+    {
+      "customer_id": "CUST-016",
+      "name": "Paolo Fernandez",
+      "email": "paolo.016@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR009",
+      "city": "Angeles City",
+      "joined_date": "2025-10-29"
+    },
+    {
+      "customer_id": "CUST-017",
+      "name": "Queenie Ignacio",
+      "email": "queenie.017@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR001",
+      "city": "Makati City",
+      "joined_date": "2026-02-10"
+    },
+    {
+      "customer_id": "CUST-018",
+      "name": "Rafael Tan",
+      "email": "rafael.018@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR003",
+      "city": "Quezon City",
+      "joined_date": "2025-05-07"
+    },
+    {
+      "customer_id": "CUST-019",
+      "name": "Sofia Lim",
+      "email": "sofia.019@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR007",
+      "city": "Davao City",
+      "joined_date": "2024-06-17"
+    },
+    {
+      "customer_id": "CUST-020",
+      "name": "Tristan Domingo",
+      "email": "tristan.020@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR001",
+      "city": "Makati City",
+      "joined_date": "2024-09-28"
+    },
+    {
+      "customer_id": "CUST-021",
+      "name": "Uma Fernandez",
+      "email": "uma.021@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR005",
+      "city": "Cebu City",
+      "joined_date": "2026-01-18"
+    },
+    {
+      "customer_id": "CUST-022",
+      "name": "Victor Ignacio",
+      "email": "victor.022@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR008",
+      "city": "Iloilo City",
+      "joined_date": "2024-10-30"
+    },
+    {
+      "customer_id": "CUST-023",
+      "name": "Wendy Lim",
+      "email": "wendy.023@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR001",
+      "city": "Makati City",
+      "joined_date": "2025-07-09"
+    },
+    {
+      "customer_id": "CUST-024",
+      "name": "Xavier Mendoza",
+      "email": "xavier.024@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR006",
+      "city": "Cebu City",
+      "joined_date": "2025-08-21"
+    },
+    {
+      "customer_id": "CUST-025",
+      "name": "Yna Gonzales",
+      "email": "yna.025@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR009",
+      "city": "Angeles City",
+      "joined_date": "2025-06-27"
+    },
+    {
+      "customer_id": "CUST-026",
+      "name": "Zach Cruz",
+      "email": "zach.026@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR001",
+      "city": "Makati City",
+      "joined_date": "2024-03-23"
+    },
+    {
+      "customer_id": "CUST-027",
+      "name": "Aira Cruz",
+      "email": "aira.027@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR002",
+      "city": "Taguig City",
+      "joined_date": "2025-11-22"
+    },
+    {
+      "customer_id": "CUST-028",
+      "name": "Ben Tan",
+      "email": "ben.028@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR007",
+      "city": "Davao City",
+      "joined_date": "2025-08-06"
+    },
+    {
+      "customer_id": "CUST-029",
+      "name": "Chloe Tan",
+      "email": "chloe.029@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR010",
+      "city": "Baguio City",
+      "joined_date": "2025-09-26"
+    },
+    {
+      "customer_id": "CUST-030",
+      "name": "Diego Ramos",
+      "email": "diego.030@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR007",
+      "city": "Davao City",
+      "joined_date": "2025-08-01"
+    },
+    {
+      "customer_id": "CUST-031",
+      "name": "Erika Herrera",
+      "email": "erika.031@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR006",
+      "city": "Cebu City",
+      "joined_date": "2024-07-28"
+    },
+    {
+      "customer_id": "CUST-032",
+      "name": "Felix Aquino",
+      "email": "felix.032@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR004",
+      "city": "Muntinlupa City",
+      "joined_date": "2024-05-14"
+    },
+    {
+      "customer_id": "CUST-033",
+      "name": "Gina Navarro",
+      "email": "gina.033@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR008",
+      "city": "Iloilo City",
+      "joined_date": "2026-02-08"
+    },
+    {
+      "customer_id": "CUST-034",
+      "name": "Hugo Ramos",
+      "email": "hugo.034@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR001",
+      "city": "Makati City",
+      "joined_date": "2025-07-30"
+    },
+    {
+      "customer_id": "CUST-035",
+      "name": "Ivy Garcia",
+      "email": "ivy.035@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR002",
+      "city": "Taguig City",
+      "joined_date": "2025-06-02"
+    },
+    {
+      "customer_id": "CUST-036",
+      "name": "Jared Flores",
+      "email": "jared.036@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR003",
+      "city": "Quezon City",
+      "joined_date": "2024-03-11"
+    },
+    {
+      "customer_id": "CUST-037",
+      "name": "Kim Tan",
+      "email": "kim.037@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR006",
+      "city": "Cebu City",
+      "joined_date": "2025-03-24"
+    },
+    {
+      "customer_id": "CUST-038",
+      "name": "Leo Ignacio",
+      "email": "leo.038@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR005",
+      "city": "Cebu City",
+      "joined_date": "2026-04-06"
+    },
+    {
+      "customer_id": "CUST-039",
+      "name": "Mae Herrera",
+      "email": "mae.039@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR001",
+      "city": "Makati City",
+      "joined_date": "2025-07-21"
+    },
+    {
+      "customer_id": "CUST-040",
+      "name": "Nico Navarro",
+      "email": "nico.040@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR002",
+      "city": "Taguig City",
+      "joined_date": "2024-05-17"
+    },
+    {
+      "customer_id": "CUST-041",
+      "name": "Odessa Flores",
+      "email": "odessa.041@example.com",
+      "membership_tier": "Gold",
+      "preferred_store_id": "STR002",
+      "city": "Taguig City",
+      "joined_date": "2026-01-30"
+    },
+    {
+      "customer_id": "CUST-042",
+      "name": "Pia Ignacio",
+      "email": "pia.042@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR003",
+      "city": "Quezon City",
+      "joined_date": "2025-09-11"
+    },
+    {
+      "customer_id": "CUST-043",
+      "name": "Quinn Lim",
+      "email": "quinn.043@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR006",
+      "city": "Cebu City",
+      "joined_date": "2025-10-11"
+    },
+    {
+      "customer_id": "CUST-044",
+      "name": "Rina Flores",
+      "email": "rina.044@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR009",
+      "city": "Angeles City",
+      "joined_date": "2026-05-16"
+    },
+    {
+      "customer_id": "CUST-045",
+      "name": "Sam Mendoza",
+      "email": "sam.045@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR002",
+      "city": "Taguig City",
+      "joined_date": "2026-04-29"
+    },
+    {
+      "customer_id": "CUST-046",
+      "name": "Toni Flores",
+      "email": "toni.046@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR001",
+      "city": "Makati City",
+      "joined_date": "2026-02-28"
+    },
+    {
+      "customer_id": "CUST-047",
+      "name": "Uly Reyes",
+      "email": "uly.047@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR005",
+      "city": "Cebu City",
+      "joined_date": "2025-03-28"
+    },
+    {
+      "customer_id": "CUST-048",
+      "name": "Vina Ignacio",
+      "email": "vina.048@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR007",
+      "city": "Davao City",
+      "joined_date": "2024-04-24"
+    },
+    {
+      "customer_id": "CUST-049",
+      "name": "Will Ramos",
+      "email": "will.049@example.com",
+      "membership_tier": "Basic",
+      "preferred_store_id": "STR003",
+      "city": "Quezon City",
+      "joined_date": "2026-05-04"
+    },
+    {
+      "customer_id": "CUST-050",
+      "name": "Zia Castro",
+      "email": "zia.050@example.com",
+      "membership_tier": "Silver",
+      "preferred_store_id": "STR010",
+      "city": "Baguio City",
+      "joined_date": "2025-03-16"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+store_id,store_name,city,province_region,open_time,close_time,contact_email
+STR001,Makati Flagship,Makati City,Metro Manila,09:00,21:00,str001@shopease.example
+STR002,BGC Central,Taguig City,Metro Manila,10:00,22:00,str002@shopease.example
+STR003,Quezon Avenue,Quezon City,Metro Manila,09:00,21:00,str003@shopease.example
+STR004,Alabang Town,Muntinlupa City,Metro Manila,10:00,21:00,str004@shopease.example
+STR005,Cebu Business Park,Cebu City,Cebu,10:00,21:00,str005@shopease.example
+STR006,IT Park Cebu,Cebu City,Cebu,10:00,22:00,str006@shopease.example
+STR007,Davao Downtown,Davao City,Davao del Sur,09:00,21:00,str007@shopease.example
+STR008,Iloilo Central,Iloilo City,Iloilo,10:00,21:00,str008@shopease.example
+STR009,Clark Tech Hub,Angeles City,Pampanga,10:00,21:00,str009@shopease.example
+STR010,Baguio Session,Baguio City,Benguet,09:00,20:00,str010@shopease.example
