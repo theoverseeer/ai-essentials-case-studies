@@ -37,7 +37,7 @@ flowchart TD
 
 ## Repository structure
 ```text
-shopease-rag-agent/
+cs03_shopease_rag_agent/
 ├── 07_cs03_shopease_rag_agent.ipynb   # the full notebook (run with outputs)
 ├── data/                              # ShopEase dataset supplied by the course (fictional)
 ├── evidence/                          # screenshots of the final run
