@@ -1,7 +1,7 @@
 # ShopEase RAG + Tool-Using AI Agent
 
 **Case Study 03 · Analytics Solutions Bootcamp #07 — Artificial Intelligence Essentials**
-Author: Brent Nicole C. Cardano
+Author: Brent Nicole C. Cardaño
 
 A retrieval-augmented generation (RAG) assistant and a tool-calling AI agent for the fictional *ShopEase Philippines* customer-support scenario. Everything runs **locally on a CPU-only laptop** with [Ollama](https://ollama.com) (`nomic-embed-text` for embeddings, `qwen2.5:7b` for chat), so no customer data leaves the machine.
 
